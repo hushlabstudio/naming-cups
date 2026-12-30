@@ -1,0 +1,8 @@
+results/
+saves/
+__pycache__/
+*.npz
+!looks.npz
+!data/*.npz
+!data/**/*.npz
+!example/*.npz
