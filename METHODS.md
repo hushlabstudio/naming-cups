@@ -96,7 +96,9 @@ nothing does when the caregiver heard a name in that trial (`wh_a3b`). The same 
 `creature/observe.py` opens a saved state and asks "What is it?" about one cup after another. Every body starts from
 the same calm state (energy 0.5, no fatigue), and the clock stands at the start of the silence at the end of the run
 (`Scene` in `scenes.py`). The memory of heard words is put back after every step. The weights and the action network
-are not changed by the scene, and the program stops if they have moved. In the scene `words`:
+are not changed by the scene, and the program stops if they have moved. At the two steps where the caregiver waits for
+an answer, the scene itself makes the body speak, in all four groups alike; which word comes out is left to the body.
+In the scene `words`:
 
 - An answer of group I is recorded, with the cues and candidates of its choice, when the body said a word and had
   heard the right name at least once before. Answers whose choice cannot be found are counted as `lost`.
